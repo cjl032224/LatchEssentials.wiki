@@ -1,5 +1,5 @@
-# Wiki Description
-In this wiki, we will go over the server details and rules, along with some of the important commands and features you can use while playing on the server.
+# LMP Description
+LMP is a community server started in September 2019. This server has been expanded and updated numerous times since it's inception. This server was created as a way for players to enjoy a Free Minecraft Server that was live 24/7. Latch implements features that he codes to the server to continuously update LMP. LMP has an economy that includes a server shop, player shops, in-game money from time played (doubled on weekends), money from killing mobs, selling items and more. Latch has implemented a TwitchBot he created that allows Twitch streamers to connect their stream to their Minecraft client while on LMP. Twitch chat will display in their Minecraft chat so streamers no longer need to have multiple windows open to view their chats.
 
 ## IP Information
 * LMP (IP) Address - **latch93.ddns.net**
