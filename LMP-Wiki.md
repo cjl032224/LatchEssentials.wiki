@@ -1,4 +1,5 @@
-# In this wiki, we will go over the server details and rules, along with some of the important commands and features you can use while playing on the server.
+# Wiki Description
+In this wiki, we will go over the server details and rules, along with some of the important commands and features you can use while playing on the server.
 
 ## IP Information
 * LMP (IP) Address - **latch93.ddns.net**
