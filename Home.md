@@ -1,7 +1,13 @@
 # Welcome to the LMP (Latch Multiplayer) Wiki!
-## In this wiki, we will detail the server details and rules, along with some of the important commands and features you can use while playing on the server.
+In this wiki, we will detail the server details and rules, along with some of the important commands and features you can use while playing on the server.
 
-### LMP has the following rules. Please ensure you follow them while playing on the server.
+## Server IP Information
+* LMP (IP) Address - **latch93.ddns.net**
+* JAVA Port Number - _25565_
+* BEDROCK Port Number - _19132_
+
+### Server Rules
+LMP has the following rules. Please ensure you follow them while playing on the server.
 1. > **DON'T STEAL**
 This is the most important rule. Simply DO NOT touch or otherwise take anything that is not yours. 
 Failure to follow this rule will result in an INSTANT BAN from the server without opportunity for appeal.
