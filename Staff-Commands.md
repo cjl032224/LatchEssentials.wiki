@@ -4,9 +4,9 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 
 ## Junior Mods
 
-| Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page
-| ----------- | ------------------------------------------------------- | ----------- | ----------- |
-| /co i       | Allows staff to inspect blocks which show who placed it, when they placed it and what block was there before     | Header      | Title|
+| Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
+| ----------- | ------------------------------------------------------- | ----------- | ----------- | -------------- |
+| /co i       | Allows staff to inspect blocks which show who placed it, when they placed it and what block was there before     | Header      | Title| asd |
 | Paragraph   | Text        | Paragraph   | Text        |
 
 |   |   |   |   |   |
