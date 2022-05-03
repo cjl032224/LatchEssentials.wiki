@@ -5,6 +5,6 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 ## Junior Mods
 
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
-| ----------- | ------------------------------------------------------- | ----------- | ----------- | -------------- |
+| ----------- | ------------------------------------------------------- | ----------- | ------------------ | -------------- |
 | /co i       | Allows staff to inspect blocks which show who placed it, when they placed it and what block was there before. It also allows staff to view the logs of any chest.     | This is used to see if any player has stolen items from another player's chest, or who griefed another player's base/build      | N/A | https://docs.coreprotect.net/ |
 | /sc [message]       | Sends a message on the server that only staff can see     | | N/A | https://www.spigotmc.org/resources/staff-chat.17706/ |
