@@ -6,5 +6,5 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page
 | ----------- | ----------- | ----------- | ----------- |
-| /co i       | Allows staff to inspect blocks which show who placed it, when they placed it and what block was there before     | Header      | Title       |
+| /co i       | Allows staff to inspect blocks which show who placed it, when they placed it and what block was there before     | Header      | Title|
 | Paragraph   | Text        | Paragraph   | Text        |
