@@ -19,5 +19,7 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 ## Mods
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
 | ---------------------- | ------------------------------------------------------------------- | ----------- | ----------------------------- |-|
-|/ban [playerName] [reason] | Warns a player | This is used to warn players if they aren't following the rules | N/A | N/A |
+|/ban [playerName] [reason] | Bans a player |  | N/A | N/A |
+|/ban [playerName] [time] [reason] | Temporarily bans a player | | N/A | N/A |
+
 
