@@ -20,6 +20,14 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
 | ---------------------- | ------------------------------------------------------------------- | ----------- | ----------------------------- |-|
 |/ban [playerName] [reason] | Bans a player |  | N/A | N/A |
-|/ban [playerName] [time] [reason] | Temporarily bans a player | | N/A | N/A |
+|/tempban [playerName] [time] [reason] | Temporarily bans a player | | N/A | N/A |
+|/check [playerName] | Shows player statistics of their notes/bans/mutes etc |  | N/A | N/A |
+|/tempmute [playerName] [time] [reason] | Temporarily mutes another player |  | N/A | N/A |
+|/mute [playerName] [reason] | Permanently mutes another player |  | N/A | N/A |
+|/gms | Switches gamemode to survival |  | Changing another player's gamemode to survival | N/A |
+|/gmsp | Switches gamemode to spectator|  | Changing another player's gamemode to spectator. Using spectator to find caves, mineshafts, etc. and explore | N/A |
+
+
+
 
 
