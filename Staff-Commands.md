@@ -30,6 +30,8 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 |/sv tipu| Toggles whether or not you can pick up items while in vanish |  | N/A | N/A |
 
 ## Administrator
+| Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
+| ---------------------- | ------------------------------------------------------------------- | ----------- | ----------------------------- |-|
 |/gmc | Switches gamemode to creative| Giving another player items stolen or lost (Due to server error) | Giving yourself or other players items| N/A |
 
 
