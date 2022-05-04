@@ -16,3 +16,6 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 |/invsee [playerName] | Opens another player's inventory | This is used to check if a player has stolen items in their inventory | You are not able to take or place within their inventory| N/A |
 |/endersee [playerName] | Opens another player's enderchest| This is used to check if a player has stolen items in their enderchest | You are not able to take or place within their enderchest| N/A |
 
+## Mods
+|/ab warn [playerName] [reason] | Warns a player | This is used to warn players if they aren't following the rules | N/A | N/A |
+
