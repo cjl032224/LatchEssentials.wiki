@@ -25,7 +25,6 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 |/mute [playerName] [reason] | Permanently mutes another player |  | N/A | N/A |
 |/gms | Switches gamemode to survival |  | Changing another player's gamemode to survival | N/A |
 |/gmsp | Switches gamemode to spectator|  | Changing another player's gamemode to spectator. Using spectator to find caves, mineshafts, etc. and explore | N/A |
-|/gms | Switches gamemode to survival |  | Changing another player's gamemode to survival | N/A |
 |/sv tipu| Toggles whether or not you can pick up items while in vanish |  | N/A | N/A |
 
 ## Administrator
