@@ -10,3 +10,4 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 |/sc [message] | Sends a message on the server that only staff can see | | N/A | https://www.spigotmc.org/resources/staff-chat.17706/ |
 |/v | Vanishes and un-vanishes the staff member | This is used to watch new players without them knowing. You join the server while in vanish. So every time you join the server, you need to run this command to un-vanish| Using this to spy on players who are not new or unvetted | N/A |
 |/tp [playerName] | Teleports the staff member to another player | This is used to teleport to another player | Using this to teleport to players that are vetted and established | N/A |
+|/ab notes | Adds a note to a player | This is used to keep track of when players do something suspicious so other staff know to keep an eye on them | N/A | N/A |
