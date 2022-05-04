@@ -3,7 +3,6 @@ I've listed each staff role and the commands they are permitted to use. I'll als
 Each role is weighted, with the higher the weight, the more permissions it has associated with it, so higher weighted roles contain the permissions from the lesser weighted roles, i.e, Admins have the same permissions as Moderators, and Moderators have the same permissions as Junior Mods. The weights are as follow, from most permissions to least permissions. I'll also include a link to each command's plugin page, so you can review more documentation if needed.
 
 ## Junior Mods
-
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
 | ---------------------- | ------------------------------------------------------------------- | ----------- | ----------------------------- |-|
 | /co i       | Allows staff to inspect blocks which show who placed it, when they placed it and what block was there before. It also allows staff to view the logs of any chest.     | This is used to see if any player has stolen items from another player's chest, or who griefed another player's base/build      | N/A | https://docs.coreprotect.net/ 
