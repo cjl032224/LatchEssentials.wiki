@@ -11,3 +11,9 @@ Each role is weighted, with the higher the weight, the more permissions it has a
 |/v | Vanishes and un-vanishes the staff member | This is used to watch new players without them knowing. You join the server while in vanish. So every time you join the server, you need to run this command to un-vanish| Using this to spy on players who are not new or unvetted | N/A |
 |/tp [playerName] | Teleports the staff member to another player | This is used to teleport to another player | Using this to teleport to players that are vetted and established | N/A |
 |/ab notes | Adds a note to a player | This is used to keep track of when players do something suspicious so other staff know to keep an eye on them | N/A | N/A |
+|/ab note [playerName] [reason] | Adds a note to a player | This is used to keep track of when players do something suspicious so other staff know to keep an eye on them | N/A | N/A |
+|/ab notes [playerName] | Views notes added to a player | This is used to view notes that has been added to the player | N/A | N/A |
+|/ab warn [playerName] [reason] | Warns a player | This is used to warn players if they aren't following the rules | N/A | N/A |
+|/invsee [playerName] | Opens another player's inventory | This is used to check if a player has stolen items in their inventory | You are not able to take or place within their inventory| N/A |
+
+
