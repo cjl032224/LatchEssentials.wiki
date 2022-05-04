@@ -3,7 +3,7 @@ I've listed each staff role and the commands they are permitted to use. I'll als
 Each role is weighted, with the higher the weight, the more permissions it has associated with it, so higher weighted roles contain the permissions from the lesser weighted roles, i.e, Admins have the same permissions as Moderators, and Moderators have the same permissions as Junior Mods. The weights are as follow, from most permissions to least permissions. I'll also include a link to each command's plugin page, so you can review more documentation if needed.
 
 ## Expectations
-assad
+I only expect you to play on the server when you have the free time and the want as I'm not paying anyone to be a staff member. But for the time you are available I expect you be model players for other players online.  Junior Mods should take notes on any suspicious players and if you think a player should be kicked or banned, message in the mod chat. Feel free to @ me, but don't @ anyone else unless they have told you that is okay.  My want, not expectation, from Junior Mods, is to join the server when a new player joins to watch them so we can ensure they are following the rules.
 
 ## Commands per Roles
 
