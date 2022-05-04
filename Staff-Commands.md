@@ -2,10 +2,12 @@
 I've listed each staff role and the commands they are permitted to use. I'll also add comments to some on how I expect you to use them.
 Each role is weighted, with the higher the weight, the more permissions it has associated with it, so higher weighted roles contain the permissions from the lesser weighted roles, i.e, Admins have the same permissions as Moderators, and Moderators have the same permissions as Junior Mods. The weights are as follow, from most permissions to least permissions. I'll also include a link to each command's plugin page, so you can review more documentation if needed.
 
-### Expectations
+## Expectations
 assad
 
-## Junior Moderator
+## Commands per Roles
+
+### Junior Moderator
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
 | ---------------------- | ------------------------------------------------------------------- | ----------- | ----------------------------- |-|
 |/co i       | Allows staff to inspect blocks which show who placed it, when they placed it and what block was there before. It also allows staff to view the logs of any chest.     | This is used to see if any player has stolen items from another player's chest, or who griefed another player's base/build      | N/A | https://docs.coreprotect.net/ 
@@ -20,7 +22,7 @@ assad
 |/invsee [playerName] | Opens another player's inventory | This is used to check if a player has stolen items in their inventory | You are not able to take or place within their inventory| N/A |
 |/endersee [playerName] | Opens another player's enderchest| This is used to check if a player has stolen items in their enderchest | You are not able to take or place within their enderchest| N/A |
 
-## Moderator
+### Moderator
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
 | ---------------------- | ------------------------------------------------------------------- | ----------- | ----------------------------- |-|
 |/ban [playerName] [reason] | Bans a player |  | N/A | N/A |
@@ -32,7 +34,7 @@ assad
 |/gmsp | Switches gamemode to spectator|  | Changing another player's gamemode to spectator. Using spectator to find caves, mineshafts, etc. and explore | N/A |
 |/sv tipu| Toggles whether or not you can pick up items while in vanish |  | N/A | N/A |
 
-## Administrator
+### Administrator
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
 | ---------------------- | ------------------------------------------------------------------- | ----------- | ----------------------------- |-|
 |/gmc | Switches gamemode to creative| Giving another player items stolen or lost (Due to server error) | Giving yourself or other players items| N/A |
