@@ -1,10 +1,12 @@
 #Latch's Features
+
 ##Added Recipes
 
 ### Enchanted Apple
 ### Bundle
 
 #Third Party Plugin Features
+
 ##Fast Leaf Decay
 ##Quests
 ##Jukebox Looper
