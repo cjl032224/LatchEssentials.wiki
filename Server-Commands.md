@@ -16,7 +16,6 @@ I've listed each command members and what they can be used for.
 
 #### Quests
 https://www.spigotmc.org/resources/quests.3711/
-
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/quests journal| Toggle the Quest Journal |
@@ -25,7 +24,7 @@ https://www.spigotmc.org/resources/quests.3711/
 |/quests take [quest] | Accept a quest via command | 
 
 #### Unenchanter Redux
-
+https://www.spigotmc.org/resources/unenchanterredux.85851/
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/unenchant [enchantment] | Can get enchantments from an item and put the enchantment on a book. To use, hold enchanted item in your hand and type /unenchant, followed by a space. It should show the enchantments on that item and allow you to pick the enchantment. Autofill the command and if you have a blank book in your inventory and enough XP levels, you will unenchant that item and get a book with that enchantment.
@@ -38,7 +37,7 @@ https://www.spigotmc.org/resources/multiverse-core.390/
 |/mv tp season4 | Teleports a player to Season 4 spawn. Players can't place/break/take items and is purely for viewing and posterity |
 
 #### Money4Mobs
-
+https://www.spigotmc.org/resources/money4mobs.85373/
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/mk toggleKM | Turn on/off mob kill message |
@@ -47,14 +46,14 @@ https://www.spigotmc.org/resources/multiverse-core.390/
 |/mk drops [mobName] | Displays custom drops, if any, and chance of custom mob dropping the custom item. |
 
 #### HeadsPlus
-
+https://www.spigotmc.org/resources/headsplus-%C2%BB-1-15-2-1-19.40265/
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/heads | Opens up a decorative Head Shop where players can purchase decorative blocks |
 |/sellhead [all/mobName] | Sells all available heads in the player's inventory |
 
 #### GSit
-
+https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-plugin-1-13-x-1-19-x.62325/
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/sit | Makes your player sit down |
