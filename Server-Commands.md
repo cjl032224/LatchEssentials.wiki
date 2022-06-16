@@ -16,6 +16,8 @@ I've listed each command members and what they can be used for.
 
 #### Quests
 
+| Command | Description |
+| ---------------------- | ------------------------------------------------------------------- |
 |/quests journal| Toggle the Quest Journal |
 |/quests list | List available quests |
 |/quests stats | View quest statistics | 
@@ -23,17 +25,37 @@ I've listed each command members and what they can be used for.
 
 #### Unenchanter Redux
 
+| Command | Description |
+| ---------------------- | ------------------------------------------------------------------- |
 |/unenchant [enchantment] | Can get enchantments from an item and put the enchantment on a book. To use, hold enchanted item in your hand and type /unenchant, followed by a space. It should show the enchantments on that item and allow you to pick the enchantment. Autofill the command and if you have a blank book in your inventory and enough XP levels, you will unenchant that item and get a book with that enchantment.
 
 #### Multiverse-Core
+
+| Command | Description |
+| ---------------------- | ------------------------------------------------------------------- |
 |/mv tp season1 | Teleports a player to Season 1 spawn. Players can't place/break/take items and is purely for viewing and posterity |
 |/mv tp season4 | Teleports a player to Season 4 spawn. Players can't place/break/take items and is purely for viewing and posterity |
+
+#### Money4Mobs
+
+| Command | Description |
+| ---------------------- | ------------------------------------------------------------------- |
 |/mk toggleKM | Turn on/off mob kill message |
 |/mk worth [mobName] | Shows the worth of a mob if you kill it |
 |/mk language [language] |  Changes the language of messages for Money4Mobs |
 |/mk drops [mobName] | Displays custom drops, if any, and chance of custom mob dropping the custom item. |
+
+#### HeadsPlus
+
+| Command | Description |
+| ---------------------- | ------------------------------------------------------------------- |
 |/heads | Opens up a decorative Head Shop where players can purchase decorative blocks |
 |/sellhead [all/mobName] | Sells all available heads in the player's inventory |
+
+#### GSit
+
+| Command | Description |
+| ---------------------- | ------------------------------------------------------------------- |
 |/sit | Makes your player sit down |
 |/crawl | Makes your player crawl on their stomach | 
 |/lay | Makes your player lay down on their back |
