@@ -16,6 +16,7 @@ I've listed each command members and what they can be used for.
 
 #### Quests
 https://www.spigotmc.org/resources/quests.3711/
+
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/quests journal| Toggle the Quest Journal |
