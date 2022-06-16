@@ -10,7 +10,10 @@ LMP is a community server started in September 2019. This server has been expand
 LMP has the following rules. Please ensure you follow them while playing on the server.
 1. > **DON'T STEAL**
 This is the most important rule. Simply DO NOT touch or otherwise take anything that is not yours. 
-Failure to follow this rule will result in an INSTANT BAN from the server without opportunity for appeal.
+First Offense: 7 day ban
+Second Offense: 30 day ban
+Third Offense: Permanent ban
+I have code that allows staff and I to see who took what items from chests. Also when... so I would suggest you don't take from a chest that isn't yours. 
 
 2. > **DON’T GRIEF**
 Do not grief other people’s builds.
@@ -39,3 +42,5 @@ ASK FIRST if you are unsure about using any third-party tool that can potentiall
 10. > You may not AFK at a spawner that does not automatically kill the mobs.  Being afk too long at a spawner lags the server, as the entities don't follow the max entity rule.
 
 11. > Do NOT harass anyone on the server, in discord or in DMs. This will result in a ban. (See Rule #3)  
+
+12. > You may not use a way to bypass the AFK autokick timer. You get money for time played and that would abuse the system I have in place.
