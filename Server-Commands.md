@@ -61,6 +61,19 @@ https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-
 |/lay | Makes your player lay down on their back |
 |/spin | Makes your player spin in place | 
 
+#### Latch's LMP Plugin
+| Command | Description |
+| ---------------------- | ------------------------------------------------------------------- |
+|/ps myshop | Opens your player shop. If you have a worth set on an item to sell, you can move it to your playershop |
+|/ps setworth [amount] | Sets worth of the item in your hand (this is cost per item) |
+|/ps open [playerName] | Opens another player's shop where you can purchase their items |
+|/bp buy | Purchases a backpack. Backpacks start with 9 slots and are upgradable |
+|/bp open | Opens your backpack | 
+|/bp upgrade | Upgrades your backpack 1 level and adds 9 more slots. Max 54 slots = Level 6 | 
+|/lmp lotto buyin | Buys the player into the lotto for the designated amount. Lottery is run once per day |
+|/lmp lotto total | Displays the total current prize of the lottery | 
+|/lmp rtp | Teleports the player to a random location for a cost. RTP will fail if it can't find a safe spot to teleport the player to. In this case, run the command again. You will only be charged if the RTP is successful | 
+
 
 
 
