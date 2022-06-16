@@ -11,6 +11,7 @@ I've listed each command members and what they can be used for.
 |/quests list | List available quests |
 |/quests stats | View quest statistics | 
 |/quests take [quest] | Accept a quest via command | 
+|/unenchant [enchantment] | Can get enchantments from an item and put the enchantment on a book. To use, hold enchanted item in your hand and type /unenchant, followed by a space. It should show the enchantments on that item and allow you to pick the enchantment. Autofill the command and if you have a blank book in your inventory and enough XP levels, you will unenchant that item and get a book with that enchantment.
 
 
 
