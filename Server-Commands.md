@@ -61,6 +61,25 @@ https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-
 |/lay | Makes your player lay down on their back |
 |/spin | Makes your player spin in place | 
 
+#### EssentialsX
+| Command | Description |
+| ---------------------- | ------------------------------------------------------------------- |
+|/afk | Sets the player's status to afk |
+|/back | Teleports the player to their last location, for a cost. This can be used to teleport back to your death to retrieve your items more easily |
+|/bal | Shows your player balance on the server|
+|/baltop| Shows the list of player balances on the server from most to least |
+|/hat| Puts valid items on your head as a hat |
+|/sethome [homeName]| Sets a warp that the player can use, max 3 home warps |
+|/delhome [homeName]| Deletes the home warp set|
+|/home [home]| Teleports the player to their named home warp|
+|/sell hand| Attempts to sell the item(s) in your hand to the server, if there is a worth set, it will sell them and you will be rewarded the money|
+|/worth | Returns the value of the item held in hand if it was sold to the server
+|/worth [itemName] | Returns the value of the selected item if it was sold to the server 
+|/spawn| Teleports the player to spawn |
+|/tpa [playerName]| Sends a teleport request to the named player and teleports if its accepted|
+|/tpaccept| Accepts the Teleport request. The requestor will teleport to your location|
+|/warp [warpName] | Warps the player to the selected warp | 
+
 #### Latch's LMP Plugin
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
@@ -73,6 +92,11 @@ https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-
 |/lmp lotto buyin | Buys the player into the lotto for the designated amount. Lottery is run once per day |
 |/lmp lotto total | Displays the total current prize of the lottery | 
 |/lmp rtp | Teleports the player to a random location for a cost. RTP will fail if it can't find a safe spot to teleport the player to. In this case, run the command again. You will only be charged if the RTP is successful | 
+|/lmp stat | Shows some season statistics for the player |
+|/lmp withdraw [amount] | Withdraws an amount of money from the player and gives the player a Money Order / Bank Note. These items have the player's name who made it and the amount it's worth | 
+|/lmp deposit | If the player has at least one Money Order / Bank Note in their inventory, it will deposit the money to their balance | 
+
+
 
 
 
