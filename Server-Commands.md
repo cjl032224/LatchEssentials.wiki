@@ -15,6 +15,7 @@ I've listed each command members and what they can be used for.
 |/tps | Shows you the ticks per second (tps) of the server. If the server is at 20 tps and you are lagging, this isn't the server lagging and you should check your connection. The lower the TPS the more laggy it will be. |
 
 #### Quests
+https://www.spigotmc.org/resources/quests.3711/
 
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
