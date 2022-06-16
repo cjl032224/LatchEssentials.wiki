@@ -1,1 +1,1 @@
-Welcome to the DiscordText wiki!
+Welcome to the LMP Wiki!!!
