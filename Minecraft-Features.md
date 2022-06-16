@@ -1,18 +1,18 @@
-#Latch's Features
+# Latch's Features
 
-##Added Recipes
+## Added Recipes
 
 ### Enchanted Apple
 ### Bundle
 
-#Third Party Plugin Features
+# Third Party Plugin Features
 
-##Fast Leaf Decay
-##Quests
-##Jukebox Looper
-##Bloodmoon
-##Veinminer
-##Proximity Chat
-##PVP Toggle
-##Bedrock Integration
-##Auto Crafter
+## Fast Leaf Decay
+## Quests
+## Jukebox Looper
+## Bloodmoon
+## Veinminer
+## Proximity Chat
+## PVP Toggle
+## Bedrock Integration
+## Auto Crafter
