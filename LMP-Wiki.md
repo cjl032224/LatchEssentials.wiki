@@ -3,7 +3,7 @@ LMP is a community server started in September 2019. This server has been expand
 
 ## IP Information
 * LMP (IP) Address - **latch93.ddns.net**
-* JAVA Port Number - _25565_
+* JAVA Port Number - _60_
 * BEDROCK Port Number - _19132_
 
 ## Rules
