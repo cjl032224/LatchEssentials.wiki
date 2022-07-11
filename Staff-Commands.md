@@ -25,8 +25,6 @@ I only expect you to play on the server when you have the free time and the want
 ### Moderator
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
 | ---------------------- | ------------------------------------------------------------------- | ----------- | ----------------------------- |-|
-|/whitelist [on/off] | Toggles whitelist | Used to toggle whitelist on and off so bedrock users can join | N/A | N/A |
-|/whitelist add [playerName] | Adds a player to the whitelist | Used to add bedrock players on the server to the whitelist | N/A | N/A |
 |/ban [playerName] [reason] | Bans a player |  | N/A | N/A |
 |/tempban [playerName] [time] [reason] | Temporarily bans a player | | N/A | N/A |
 |/check [playerName] | Shows player statistics of their notes/bans/mutes etc |  | N/A | N/A |
