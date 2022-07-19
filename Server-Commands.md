@@ -111,6 +111,11 @@ In Progress
 |/lts | Opens Limited Time Shop Menu | 
 |/lmpshop | Opens LMP Shop Menu | 
 
+#### Editable Signs
+| Command | Description |
+| ---------------------- | ------------------------------------------------------------------- |
+|/es | Toggles the edit sign feature (sneak right click on a sign to edit | 
+
 
 
 
