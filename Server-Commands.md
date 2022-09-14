@@ -118,7 +118,7 @@ In Progress
 
 #### Skoice proximity chat
 https://www.spigotmc.org/resources/skoice-proximity-voice-chat.82861/
-#### Commands from on the Minecraft Server (LMP)
+##### Commands from on the Minecraft Server (LMP)
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/skoice link [code] |  Link your Minecraft account to Discord | 
