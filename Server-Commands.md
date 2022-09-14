@@ -116,15 +116,15 @@ In Progress
 | ---------------------- | ------------------------------------------------------------------- |
 |/es | Toggles the edit sign feature (sneak right click on a sign to edit | 
 
-#### Editable Signs
+#### Skoice proximity chat
 https://www.spigotmc.org/resources/skoice-proximity-voice-chat.82861/
-### Commands from on the Minecraft Server (LMP)
+#### Commands from on the Minecraft Server (LMP)
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/skoice link [code] |  Link your Minecraft account to Discord | 
 |/skoice unlink |  Link your Minecraft account to Discord | 
 
-### Commands from Discord
+##### Commands from Discord
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/link |  Get a code to link your Discord account to Minecraft | 
