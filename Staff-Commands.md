@@ -21,6 +21,7 @@ I only expect you to play on the server when you have the free time and the want
 |/invsee [playerName] | Opens another player's inventory | This is used to check if a player has stolen items in their inventory | You are not able to take or place within their inventory| N/A |
 |/endersee [playerName] | Opens another player's enderchest| This is used to check if a player has stolen items in their enderchest | You are not able to take or place within their enderchest| N/A |
 |/gms | Switches gamemode to survival |  | Changing another player's gamemode to survival | N/A |
+|/gmsp | Switches gamemode to spectator|  | Changing another player's gamemode to spectator. Using spectator to find caves, mineshafts, etc. and explore | N/A |
 
 ### Moderator
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
@@ -31,7 +32,6 @@ I only expect you to play on the server when you have the free time and the want
 |/tempmute [playerName] [time] [reason] | Temporarily mutes another player |  | N/A | N/A |
 |/mute [playerName] [reason] | Permanently mutes another player |  | N/A | N/A |
 |/sv tipu| Toggles whether or not you can pick up items while in vanish |  | N/A | N/A |
-|/gmsp | Switches gamemode to spectator|  | Changing another player's gamemode to spectator. Using spectator to find caves, mineshafts, etc. and explore | N/A |
 
 ### Administrator
 | Command | Description | Intended Use | Unpermitted Use | Link to Plugin Page |
