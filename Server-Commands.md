@@ -101,8 +101,9 @@ In Progress
 |/lmp stat | Shows some season statistics for the player |
 |/lmp withdraw [amount] | Withdraws an amount of money from the player and gives the player a Money Order / Bank Note. These items have the player's name who made it and the amount it's worth | 
 |/lmp deposit | If the player has at least one Money Order / Bank Note in their inventory, it will deposit the money to their balance | 
-|/twitch start | Starts your twitch bot if you've added credentials |
-|/twitch stop | Stops your twitch bot |
+|/lmp claim | Drops items at the player's feet if items are available to claim |
+|/lmp online | Displays the worlds all online players are in |
+|/lmp xp | Shows the amount of XP the player has |
 
 #### BossShopPro
 | Command | Description |
