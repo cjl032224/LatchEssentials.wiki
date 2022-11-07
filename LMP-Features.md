@@ -52,13 +52,12 @@ If a player places a chest down, and another player takes an item from it, then 
 Players on LMP can run a command and send a private Discord message to a player who isn't online
 
 # Third Party Plugin Features
-
-## Fast Leaf Decay
-## Quests
-## Jukebox Looper
-## Bloodmoon
-## Veinminer
-## Proximity Chat
-## PVP Toggle
-## Bedrock Integration
-## Auto Crafter
+1. Fast Leaf Decay
+2. Quests
+3. Jukebox Looper
+4. Bloodmoon (Disabled)
+5. Veinminer
+6. Proximity Chat
+7. PVP Toggle
+8. Bedrock Integration
+9. Auto Crafter
