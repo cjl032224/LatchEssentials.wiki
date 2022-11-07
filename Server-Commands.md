@@ -35,6 +35,7 @@ https://www.spigotmc.org/resources/multiverse-core.390/
 | ---------------------- | ------------------------------------------------------------------- |
 |/mv tp season1 | Teleports a player to Season 1 spawn. Players can't place/break/take items and is purely for viewing and posterity |
 |/mv tp season4 | Teleports a player to Season 4 spawn. Players can't place/break/take items and is purely for viewing and posterity |
+|/mv tp season5 | Teleports a player to Season 5 spawn. Players can't place/break/take items and is purely for viewing and posterity |
 
 #### Money4Mobs
 https://www.spigotmc.org/resources/money4mobs.85373/
