@@ -42,14 +42,14 @@
   * Purchasable in the /shop, for a price, players can break bedrock.
 * **Discord Integration**
   * I've coded a bunch of features that enhances player experience through integrating LMP and Discord. The following are only a few features I've added.
-* **Communication to LMP from Discord**
-  * Members can talk to players on LMP from the minecraft-chat channel
-* **Communication to Discord from LMP**
-  * When players type in their Minecraft client chat, it also gets sent to the Discord minecraft-chat channel
-* **Chest Protect**
-  * If a player places a chest down, and another player takes an item from it, then the player who placed the chest will receive a private message from my bot in Discord. The chest owner can deny/approve or ignore that chest. If a chest is denied access, my bot sends a message to my staff with the chest location and who stole, so we can investigate. If approved, then that 'thief' will be allowed access to that chest. 
-* **Send private message to player in discord from LMP**
-  * Players on LMP can run a command and send a private Discord message to a player who isn't online
+  * **Communication to LMP from Discord**
+    * Members can talk to players on LMP from the minecraft-chat channel
+  * **Communication to Discord from LMP**
+    * When players type in their Minecraft client chat, it also gets sent to the Discord minecraft-chat channel
+  * **Chest Protect**
+    * If a player places a chest down, and another player takes an item from it, then the player who placed the chest will receive a private message from my bot in Discord. The chest owner can deny/approve or ignore that chest. If a chest is denied access, my bot sends a message to my staff with the chest location and who stole, so we can investigate. If approved, then that 'thief' will be allowed access to that chest. 
+  * **Send private message to player in discord from LMP**
+    * Players on LMP can run a command and send a private Discord message to a player who isn't online
 
 # Third Party Plugin Features
 1. Fast Leaf Decay
