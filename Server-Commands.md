@@ -86,7 +86,7 @@ In Progress
 |/tpdeny | Denies the teleportation request |
 |/warp [warpName] | Warps the player to the selected warp | 
 
-#### Latch's LMP Plugin
+#### Latch's Essentials Plugin
 | Command | Description |
 | ---------------------- | ------------------------------------------------------------------- |
 |/ps myshop | Opens your player shop. If you have a worth set on an item to sell, you can move it to your playershop |
@@ -105,6 +105,7 @@ In Progress
 |/lmp claim | Drops items at the player's feet if items are available to claim |
 |/lmp online | Displays the worlds all online players are in |
 |/lmp xp | Shows the amount of XP the player has |
+|/dcmsg [playerMinecraftName] [message] | Sends a private Discord message to a player  |
 
 #### BossShopPro
 | Command | Description |
