@@ -10,8 +10,8 @@
 
 * **Player Shop**
   * Players are able to set worth of items in their inventory and put them in a GUI Player Shop for other players to purchase. If someone purchases an item from your shop, you will receive a Discord Private Message from my bot telling you who bought what item, and how much money you received.
-### Backpacks
-Players are able to purchase a backpack that starts with 9 slots. Players are then able to purchase level upgrades, which increases the backpack size by 9 slots until the backpack's size is at 54 slots.
+* **Backpacks**
+  * Players are able to purchase a backpack that starts with 9 slots. Players are then able to purchase level upgrades, which increases the backpack size by 9 slots until the backpack's size is at 54 slots.
 ### Twitch Bot
 Players can link their Twitch channel to my bot, which allows their Twitch chat to display in their Minecraft chat's. The bot also shows Twitch followers, subscribers and channel points.
 ### Random Item Generator
