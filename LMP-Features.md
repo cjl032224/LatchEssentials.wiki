@@ -40,6 +40,9 @@
   * Limited Time Item that randomly takes 1 heart from the mob hit, and gives it to the player.
 * **Bedrock Breaker Pickaxe**
   * Purchasable in the /shop, for a price, players can break bedrock.
+* **Item Auto Sorter**
+  * Players are able to send items from a master input chest to a designated output chest. The output chest can be in an unloaded chunk.
+  * How-To video here -> https://youtu.be/RCSf-h2dNvw
 * **Discord Integration**
   * I've coded a bunch of features that enhances player experience through integrating LMP and Discord. The following are only a few features I've added.
   * **Communication to LMP from Discord**
